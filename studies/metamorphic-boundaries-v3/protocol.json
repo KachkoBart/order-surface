@@ -1,0 +1,84 @@
+{
+  "artifacts": [
+    "execution.json",
+    "sessions.csv",
+    "summary.json",
+    "REPORT.md",
+    "study.png",
+    "study.py",
+    "research.ipynb"
+  ],
+  "baseline": "64 uniform values on [0,1) with the same mutation, tolerance, and seeds",
+  "execution": {
+    "seed": 20261208,
+    "replicates": 80,
+    "factors": [
+      {
+        "label": "endpoint / 4",
+        "boundary_draws": 4,
+        "mutation_family": 0
+      },
+      {
+        "label": "near zero / 4",
+        "boundary_draws": 4,
+        "mutation_family": 1
+      },
+      {
+        "label": "interior / 4",
+        "boundary_draws": 4,
+        "mutation_family": 2
+      },
+      {
+        "label": "endpoint / 16",
+        "boundary_draws": 16,
+        "mutation_family": 0
+      },
+      {
+        "label": "near zero / 16",
+        "boundary_draws": 16,
+        "mutation_family": 1
+      },
+      {
+        "label": "interior / 16",
+        "boundary_draws": 16,
+        "mutation_family": 2
+      },
+      {
+        "label": "endpoint / 32",
+        "boundary_draws": 32,
+        "mutation_family": 0
+      },
+      {
+        "label": "near zero / 32",
+        "boundary_draws": 32,
+        "mutation_family": 1
+      },
+      {
+        "label": "interior / 32",
+        "boundary_draws": 32,
+        "mutation_family": 2
+      }
+    ]
+  },
+  "experimental_design": "Paired 64-query suites. Replace the first x uniform draws with independent draws from the fixed set 0, 0.00001, and 0.002. Mutation families are exact zero, a near-zero neighborhood, and a narrow interior interval.",
+  "hypothesis": "Replacing a subset of uniform samples with exact and near-boundary cases increases detection for boundary families, at a cost for interior-only mutations.",
+  "limitations": "Three deliberately constructed mutation families. The reference is an analytic surrogate, not QuantLib. Test reduction is illustrative, without estimates of defect prevalence.",
+  "metrics": [
+    "Fraction of replicate test suites detecting at least one wrong value"
+  ],
+  "reproducibility_manifest": {
+    "method": "fixed NumPy generator, paired by unique replicate id",
+    "seed": 20261208
+  },
+  "research_id": "metamorphic-boundaries",
+  "research_question": "Which equal-budget input grids catch seeded degeneracy defects in a small analytic pricing surrogate?",
+  "schema": 1,
+  "sources": [
+    "https://arxiv.org/abs/2612.08991"
+  ],
+  "statistical_tests": "Descriptive observed detection fractions and paired differences. Both are confined to the reproduced seeds and seeded mutation families; no confidence intervals or hypothesis tests are reported.",
+  "dataset": {
+    "origin": "synthetic",
+    "external_files": []
+  }
+}

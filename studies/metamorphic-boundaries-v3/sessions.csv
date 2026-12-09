@@ -1,0 +1,721 @@
+factor,replicate,metric,baseline
+endpoint / 4,0,0.0,0.0
+endpoint / 4,1,1.0,0.0
+endpoint / 4,2,1.0,0.0
+endpoint / 4,3,1.0,0.0
+endpoint / 4,4,1.0,0.0
+endpoint / 4,5,1.0,0.0
+endpoint / 4,6,1.0,0.0
+endpoint / 4,7,1.0,0.0
+endpoint / 4,8,1.0,0.0
+endpoint / 4,9,1.0,0.0
+endpoint / 4,10,1.0,0.0
+endpoint / 4,11,1.0,0.0
+endpoint / 4,12,0.0,0.0
+endpoint / 4,13,0.0,0.0
+endpoint / 4,14,1.0,0.0
+endpoint / 4,15,1.0,0.0
+endpoint / 4,16,1.0,0.0
+endpoint / 4,17,0.0,0.0
+endpoint / 4,18,0.0,0.0
+endpoint / 4,19,1.0,0.0
+endpoint / 4,20,1.0,0.0
+endpoint / 4,21,0.0,0.0
+endpoint / 4,22,1.0,0.0
+endpoint / 4,23,1.0,0.0
+endpoint / 4,24,1.0,0.0
+endpoint / 4,25,1.0,0.0
+endpoint / 4,26,1.0,0.0
+endpoint / 4,27,0.0,0.0
+endpoint / 4,28,1.0,0.0
+endpoint / 4,29,1.0,0.0
+endpoint / 4,30,1.0,0.0
+endpoint / 4,31,0.0,0.0
+endpoint / 4,32,1.0,0.0
+endpoint / 4,33,1.0,0.0
+endpoint / 4,34,1.0,0.0
+endpoint / 4,35,1.0,0.0
+endpoint / 4,36,1.0,0.0
+endpoint / 4,37,1.0,0.0
+endpoint / 4,38,1.0,0.0
+endpoint / 4,39,1.0,0.0
+endpoint / 4,40,1.0,0.0
+endpoint / 4,41,1.0,0.0
+endpoint / 4,42,1.0,0.0
+endpoint / 4,43,1.0,0.0
+endpoint / 4,44,1.0,0.0
+endpoint / 4,45,0.0,0.0
+endpoint / 4,46,0.0,0.0
+endpoint / 4,47,1.0,0.0
+endpoint / 4,48,0.0,0.0
+endpoint / 4,49,1.0,0.0
+endpoint / 4,50,1.0,0.0
+endpoint / 4,51,1.0,0.0
+endpoint / 4,52,1.0,0.0
+endpoint / 4,53,0.0,0.0
+endpoint / 4,54,1.0,0.0
+endpoint / 4,55,1.0,0.0
+endpoint / 4,56,1.0,0.0
+endpoint / 4,57,0.0,0.0
+endpoint / 4,58,1.0,0.0
+endpoint / 4,59,1.0,0.0
+endpoint / 4,60,0.0,0.0
+endpoint / 4,61,1.0,0.0
+endpoint / 4,62,1.0,0.0
+endpoint / 4,63,1.0,0.0
+endpoint / 4,64,1.0,0.0
+endpoint / 4,65,1.0,0.0
+endpoint / 4,66,1.0,0.0
+endpoint / 4,67,1.0,0.0
+endpoint / 4,68,0.0,0.0
+endpoint / 4,69,1.0,0.0
+endpoint / 4,70,1.0,0.0
+endpoint / 4,71,1.0,0.0
+endpoint / 4,72,1.0,0.0
+endpoint / 4,73,1.0,0.0
+endpoint / 4,74,0.0,0.0
+endpoint / 4,75,1.0,0.0
+endpoint / 4,76,1.0,0.0
+endpoint / 4,77,0.0,0.0
+endpoint / 4,78,1.0,0.0
+endpoint / 4,79,1.0,0.0
+near zero / 4,0,1.0,0.0
+near zero / 4,1,1.0,0.0
+near zero / 4,2,1.0,0.0
+near zero / 4,3,1.0,0.0
+near zero / 4,4,1.0,0.0
+near zero / 4,5,1.0,0.0
+near zero / 4,6,1.0,0.0
+near zero / 4,7,1.0,0.0
+near zero / 4,8,1.0,0.0
+near zero / 4,9,1.0,1.0
+near zero / 4,10,1.0,0.0
+near zero / 4,11,1.0,0.0
+near zero / 4,12,1.0,1.0
+near zero / 4,13,1.0,0.0
+near zero / 4,14,1.0,1.0
+near zero / 4,15,1.0,1.0
+near zero / 4,16,1.0,1.0
+near zero / 4,17,1.0,1.0
+near zero / 4,18,1.0,1.0
+near zero / 4,19,1.0,1.0
+near zero / 4,20,1.0,0.0
+near zero / 4,21,1.0,0.0
+near zero / 4,22,1.0,0.0
+near zero / 4,23,1.0,0.0
+near zero / 4,24,1.0,1.0
+near zero / 4,25,1.0,0.0
+near zero / 4,26,1.0,0.0
+near zero / 4,27,1.0,1.0
+near zero / 4,28,1.0,0.0
+near zero / 4,29,1.0,0.0
+near zero / 4,30,1.0,1.0
+near zero / 4,31,1.0,0.0
+near zero / 4,32,1.0,0.0
+near zero / 4,33,1.0,0.0
+near zero / 4,34,1.0,0.0
+near zero / 4,35,1.0,0.0
+near zero / 4,36,1.0,1.0
+near zero / 4,37,1.0,0.0
+near zero / 4,38,1.0,0.0
+near zero / 4,39,1.0,0.0
+near zero / 4,40,1.0,0.0
+near zero / 4,41,1.0,0.0
+near zero / 4,42,1.0,0.0
+near zero / 4,43,1.0,0.0
+near zero / 4,44,1.0,1.0
+near zero / 4,45,1.0,0.0
+near zero / 4,46,1.0,1.0
+near zero / 4,47,1.0,0.0
+near zero / 4,48,1.0,1.0
+near zero / 4,49,1.0,0.0
+near zero / 4,50,1.0,0.0
+near zero / 4,51,1.0,0.0
+near zero / 4,52,1.0,0.0
+near zero / 4,53,1.0,0.0
+near zero / 4,54,1.0,0.0
+near zero / 4,55,1.0,0.0
+near zero / 4,56,1.0,0.0
+near zero / 4,57,1.0,1.0
+near zero / 4,58,1.0,1.0
+near zero / 4,59,1.0,0.0
+near zero / 4,60,1.0,1.0
+near zero / 4,61,1.0,0.0
+near zero / 4,62,1.0,1.0
+near zero / 4,63,1.0,1.0
+near zero / 4,64,1.0,0.0
+near zero / 4,65,1.0,0.0
+near zero / 4,66,1.0,0.0
+near zero / 4,67,1.0,0.0
+near zero / 4,68,1.0,0.0
+near zero / 4,69,1.0,0.0
+near zero / 4,70,1.0,0.0
+near zero / 4,71,1.0,0.0
+near zero / 4,72,1.0,0.0
+near zero / 4,73,1.0,1.0
+near zero / 4,74,1.0,0.0
+near zero / 4,75,1.0,1.0
+near zero / 4,76,1.0,1.0
+near zero / 4,77,1.0,0.0
+near zero / 4,78,1.0,0.0
+near zero / 4,79,1.0,0.0
+interior / 4,0,1.0,1.0
+interior / 4,1,1.0,1.0
+interior / 4,2,1.0,1.0
+interior / 4,3,1.0,1.0
+interior / 4,4,1.0,1.0
+interior / 4,5,0.0,0.0
+interior / 4,6,0.0,0.0
+interior / 4,7,1.0,1.0
+interior / 4,8,1.0,1.0
+interior / 4,9,1.0,1.0
+interior / 4,10,1.0,1.0
+interior / 4,11,0.0,0.0
+interior / 4,12,0.0,0.0
+interior / 4,13,1.0,1.0
+interior / 4,14,1.0,1.0
+interior / 4,15,1.0,1.0
+interior / 4,16,1.0,1.0
+interior / 4,17,1.0,1.0
+interior / 4,18,1.0,1.0
+interior / 4,19,1.0,1.0
+interior / 4,20,1.0,1.0
+interior / 4,21,1.0,1.0
+interior / 4,22,1.0,1.0
+interior / 4,23,0.0,0.0
+interior / 4,24,1.0,1.0
+interior / 4,25,1.0,1.0
+interior / 4,26,1.0,1.0
+interior / 4,27,1.0,1.0
+interior / 4,28,1.0,1.0
+interior / 4,29,1.0,1.0
+interior / 4,30,0.0,1.0
+interior / 4,31,1.0,1.0
+interior / 4,32,1.0,1.0
+interior / 4,33,1.0,1.0
+interior / 4,34,0.0,0.0
+interior / 4,35,1.0,1.0
+interior / 4,36,0.0,0.0
+interior / 4,37,1.0,1.0
+interior / 4,38,0.0,0.0
+interior / 4,39,1.0,1.0
+interior / 4,40,0.0,0.0
+interior / 4,41,0.0,0.0
+interior / 4,42,0.0,0.0
+interior / 4,43,1.0,1.0
+interior / 4,44,1.0,1.0
+interior / 4,45,1.0,1.0
+interior / 4,46,1.0,1.0
+interior / 4,47,1.0,1.0
+interior / 4,48,0.0,0.0
+interior / 4,49,1.0,1.0
+interior / 4,50,1.0,1.0
+interior / 4,51,0.0,0.0
+interior / 4,52,1.0,1.0
+interior / 4,53,1.0,1.0
+interior / 4,54,1.0,1.0
+interior / 4,55,0.0,0.0
+interior / 4,56,1.0,1.0
+interior / 4,57,1.0,1.0
+interior / 4,58,1.0,1.0
+interior / 4,59,1.0,1.0
+interior / 4,60,1.0,1.0
+interior / 4,61,0.0,0.0
+interior / 4,62,0.0,0.0
+interior / 4,63,1.0,1.0
+interior / 4,64,1.0,1.0
+interior / 4,65,0.0,0.0
+interior / 4,66,1.0,1.0
+interior / 4,67,1.0,1.0
+interior / 4,68,1.0,1.0
+interior / 4,69,1.0,1.0
+interior / 4,70,1.0,1.0
+interior / 4,71,1.0,1.0
+interior / 4,72,1.0,1.0
+interior / 4,73,1.0,1.0
+interior / 4,74,1.0,1.0
+interior / 4,75,1.0,1.0
+interior / 4,76,0.0,0.0
+interior / 4,77,1.0,1.0
+interior / 4,78,1.0,1.0
+interior / 4,79,0.0,0.0
+endpoint / 16,0,1.0,0.0
+endpoint / 16,1,1.0,0.0
+endpoint / 16,2,1.0,0.0
+endpoint / 16,3,1.0,0.0
+endpoint / 16,4,1.0,0.0
+endpoint / 16,5,1.0,0.0
+endpoint / 16,6,1.0,0.0
+endpoint / 16,7,1.0,0.0
+endpoint / 16,8,1.0,0.0
+endpoint / 16,9,1.0,0.0
+endpoint / 16,10,1.0,0.0
+endpoint / 16,11,1.0,0.0
+endpoint / 16,12,1.0,0.0
+endpoint / 16,13,1.0,0.0
+endpoint / 16,14,1.0,0.0
+endpoint / 16,15,1.0,0.0
+endpoint / 16,16,1.0,0.0
+endpoint / 16,17,1.0,0.0
+endpoint / 16,18,1.0,0.0
+endpoint / 16,19,1.0,0.0
+endpoint / 16,20,1.0,0.0
+endpoint / 16,21,1.0,0.0
+endpoint / 16,22,1.0,0.0
+endpoint / 16,23,1.0,0.0
+endpoint / 16,24,1.0,0.0
+endpoint / 16,25,1.0,0.0
+endpoint / 16,26,1.0,0.0
+endpoint / 16,27,1.0,0.0
+endpoint / 16,28,1.0,0.0
+endpoint / 16,29,1.0,0.0
+endpoint / 16,30,1.0,0.0
+endpoint / 16,31,1.0,0.0
+endpoint / 16,32,1.0,0.0
+endpoint / 16,33,1.0,0.0
+endpoint / 16,34,1.0,0.0
+endpoint / 16,35,1.0,0.0
+endpoint / 16,36,1.0,0.0
+endpoint / 16,37,1.0,0.0
+endpoint / 16,38,1.0,0.0
+endpoint / 16,39,1.0,0.0
+endpoint / 16,40,1.0,0.0
+endpoint / 16,41,1.0,0.0
+endpoint / 16,42,1.0,0.0
+endpoint / 16,43,1.0,0.0
+endpoint / 16,44,1.0,0.0
+endpoint / 16,45,1.0,0.0
+endpoint / 16,46,1.0,0.0
+endpoint / 16,47,1.0,0.0
+endpoint / 16,48,1.0,0.0
+endpoint / 16,49,1.0,0.0
+endpoint / 16,50,1.0,0.0
+endpoint / 16,51,1.0,0.0
+endpoint / 16,52,1.0,0.0
+endpoint / 16,53,1.0,0.0
+endpoint / 16,54,1.0,0.0
+endpoint / 16,55,1.0,0.0
+endpoint / 16,56,1.0,0.0
+endpoint / 16,57,1.0,0.0
+endpoint / 16,58,1.0,0.0
+endpoint / 16,59,1.0,0.0
+endpoint / 16,60,1.0,0.0
+endpoint / 16,61,1.0,0.0
+endpoint / 16,62,1.0,0.0
+endpoint / 16,63,1.0,0.0
+endpoint / 16,64,1.0,0.0
+endpoint / 16,65,1.0,0.0
+endpoint / 16,66,1.0,0.0
+endpoint / 16,67,1.0,0.0
+endpoint / 16,68,1.0,0.0
+endpoint / 16,69,1.0,0.0
+endpoint / 16,70,1.0,0.0
+endpoint / 16,71,1.0,0.0
+endpoint / 16,72,1.0,0.0
+endpoint / 16,73,1.0,0.0
+endpoint / 16,74,1.0,0.0
+endpoint / 16,75,1.0,0.0
+endpoint / 16,76,1.0,0.0
+endpoint / 16,77,1.0,0.0
+endpoint / 16,78,1.0,0.0
+endpoint / 16,79,1.0,0.0
+near zero / 16,0,1.0,0.0
+near zero / 16,1,1.0,0.0
+near zero / 16,2,1.0,0.0
+near zero / 16,3,1.0,0.0
+near zero / 16,4,1.0,0.0
+near zero / 16,5,1.0,0.0
+near zero / 16,6,1.0,0.0
+near zero / 16,7,1.0,0.0
+near zero / 16,8,1.0,0.0
+near zero / 16,9,1.0,1.0
+near zero / 16,10,1.0,0.0
+near zero / 16,11,1.0,0.0
+near zero / 16,12,1.0,1.0
+near zero / 16,13,1.0,0.0
+near zero / 16,14,1.0,1.0
+near zero / 16,15,1.0,1.0
+near zero / 16,16,1.0,1.0
+near zero / 16,17,1.0,1.0
+near zero / 16,18,1.0,1.0
+near zero / 16,19,1.0,1.0
+near zero / 16,20,1.0,0.0
+near zero / 16,21,1.0,0.0
+near zero / 16,22,1.0,0.0
+near zero / 16,23,1.0,0.0
+near zero / 16,24,1.0,1.0
+near zero / 16,25,1.0,0.0
+near zero / 16,26,1.0,0.0
+near zero / 16,27,1.0,1.0
+near zero / 16,28,1.0,0.0
+near zero / 16,29,1.0,0.0
+near zero / 16,30,1.0,1.0
+near zero / 16,31,1.0,0.0
+near zero / 16,32,1.0,0.0
+near zero / 16,33,1.0,0.0
+near zero / 16,34,1.0,0.0
+near zero / 16,35,1.0,0.0
+near zero / 16,36,1.0,1.0
+near zero / 16,37,1.0,0.0
+near zero / 16,38,1.0,0.0
+near zero / 16,39,1.0,0.0
+near zero / 16,40,1.0,0.0
+near zero / 16,41,1.0,0.0
+near zero / 16,42,1.0,0.0
+near zero / 16,43,1.0,0.0
+near zero / 16,44,1.0,1.0
+near zero / 16,45,1.0,0.0
+near zero / 16,46,1.0,1.0
+near zero / 16,47,1.0,0.0
+near zero / 16,48,1.0,1.0
+near zero / 16,49,1.0,0.0
+near zero / 16,50,1.0,0.0
+near zero / 16,51,1.0,0.0
+near zero / 16,52,1.0,0.0
+near zero / 16,53,1.0,0.0
+near zero / 16,54,1.0,0.0
+near zero / 16,55,1.0,0.0
+near zero / 16,56,1.0,0.0
+near zero / 16,57,1.0,1.0
+near zero / 16,58,1.0,1.0
+near zero / 16,59,1.0,0.0
+near zero / 16,60,1.0,1.0
+near zero / 16,61,1.0,0.0
+near zero / 16,62,1.0,1.0
+near zero / 16,63,1.0,1.0
+near zero / 16,64,1.0,0.0
+near zero / 16,65,1.0,0.0
+near zero / 16,66,1.0,0.0
+near zero / 16,67,1.0,0.0
+near zero / 16,68,1.0,0.0
+near zero / 16,69,1.0,0.0
+near zero / 16,70,1.0,0.0
+near zero / 16,71,1.0,0.0
+near zero / 16,72,1.0,0.0
+near zero / 16,73,1.0,1.0
+near zero / 16,74,1.0,0.0
+near zero / 16,75,1.0,1.0
+near zero / 16,76,1.0,1.0
+near zero / 16,77,1.0,0.0
+near zero / 16,78,1.0,0.0
+near zero / 16,79,1.0,0.0
+interior / 16,0,1.0,1.0
+interior / 16,1,1.0,1.0
+interior / 16,2,0.0,1.0
+interior / 16,3,1.0,1.0
+interior / 16,4,1.0,1.0
+interior / 16,5,0.0,0.0
+interior / 16,6,0.0,0.0
+interior / 16,7,1.0,1.0
+interior / 16,8,1.0,1.0
+interior / 16,9,1.0,1.0
+interior / 16,10,1.0,1.0
+interior / 16,11,0.0,0.0
+interior / 16,12,0.0,0.0
+interior / 16,13,1.0,1.0
+interior / 16,14,1.0,1.0
+interior / 16,15,1.0,1.0
+interior / 16,16,1.0,1.0
+interior / 16,17,1.0,1.0
+interior / 16,18,0.0,1.0
+interior / 16,19,1.0,1.0
+interior / 16,20,1.0,1.0
+interior / 16,21,0.0,1.0
+interior / 16,22,1.0,1.0
+interior / 16,23,0.0,0.0
+interior / 16,24,1.0,1.0
+interior / 16,25,1.0,1.0
+interior / 16,26,1.0,1.0
+interior / 16,27,1.0,1.0
+interior / 16,28,1.0,1.0
+interior / 16,29,1.0,1.0
+interior / 16,30,0.0,1.0
+interior / 16,31,1.0,1.0
+interior / 16,32,1.0,1.0
+interior / 16,33,1.0,1.0
+interior / 16,34,0.0,0.0
+interior / 16,35,1.0,1.0
+interior / 16,36,0.0,0.0
+interior / 16,37,1.0,1.0
+interior / 16,38,0.0,0.0
+interior / 16,39,1.0,1.0
+interior / 16,40,0.0,0.0
+interior / 16,41,0.0,0.0
+interior / 16,42,0.0,0.0
+interior / 16,43,1.0,1.0
+interior / 16,44,0.0,1.0
+interior / 16,45,1.0,1.0
+interior / 16,46,1.0,1.0
+interior / 16,47,1.0,1.0
+interior / 16,48,0.0,0.0
+interior / 16,49,1.0,1.0
+interior / 16,50,0.0,1.0
+interior / 16,51,0.0,0.0
+interior / 16,52,1.0,1.0
+interior / 16,53,1.0,1.0
+interior / 16,54,1.0,1.0
+interior / 16,55,0.0,0.0
+interior / 16,56,1.0,1.0
+interior / 16,57,1.0,1.0
+interior / 16,58,1.0,1.0
+interior / 16,59,1.0,1.0
+interior / 16,60,0.0,1.0
+interior / 16,61,0.0,0.0
+interior / 16,62,0.0,0.0
+interior / 16,63,0.0,1.0
+interior / 16,64,1.0,1.0
+interior / 16,65,0.0,0.0
+interior / 16,66,1.0,1.0
+interior / 16,67,1.0,1.0
+interior / 16,68,1.0,1.0
+interior / 16,69,1.0,1.0
+interior / 16,70,1.0,1.0
+interior / 16,71,1.0,1.0
+interior / 16,72,1.0,1.0
+interior / 16,73,1.0,1.0
+interior / 16,74,0.0,1.0
+interior / 16,75,1.0,1.0
+interior / 16,76,0.0,0.0
+interior / 16,77,1.0,1.0
+interior / 16,78,1.0,1.0
+interior / 16,79,0.0,0.0
+endpoint / 32,0,1.0,0.0
+endpoint / 32,1,1.0,0.0
+endpoint / 32,2,1.0,0.0
+endpoint / 32,3,1.0,0.0
+endpoint / 32,4,1.0,0.0
+endpoint / 32,5,1.0,0.0
+endpoint / 32,6,1.0,0.0
+endpoint / 32,7,1.0,0.0
+endpoint / 32,8,1.0,0.0
+endpoint / 32,9,1.0,0.0
+endpoint / 32,10,1.0,0.0
+endpoint / 32,11,1.0,0.0
+endpoint / 32,12,1.0,0.0
+endpoint / 32,13,1.0,0.0
+endpoint / 32,14,1.0,0.0
+endpoint / 32,15,1.0,0.0
+endpoint / 32,16,1.0,0.0
+endpoint / 32,17,1.0,0.0
+endpoint / 32,18,1.0,0.0
+endpoint / 32,19,1.0,0.0
+endpoint / 32,20,1.0,0.0
+endpoint / 32,21,1.0,0.0
+endpoint / 32,22,1.0,0.0
+endpoint / 32,23,1.0,0.0
+endpoint / 32,24,1.0,0.0
+endpoint / 32,25,1.0,0.0
+endpoint / 32,26,1.0,0.0
+endpoint / 32,27,1.0,0.0
+endpoint / 32,28,1.0,0.0
+endpoint / 32,29,1.0,0.0
+endpoint / 32,30,1.0,0.0
+endpoint / 32,31,1.0,0.0
+endpoint / 32,32,1.0,0.0
+endpoint / 32,33,1.0,0.0
+endpoint / 32,34,1.0,0.0
+endpoint / 32,35,1.0,0.0
+endpoint / 32,36,1.0,0.0
+endpoint / 32,37,1.0,0.0
+endpoint / 32,38,1.0,0.0
+endpoint / 32,39,1.0,0.0
+endpoint / 32,40,1.0,0.0
+endpoint / 32,41,1.0,0.0
+endpoint / 32,42,1.0,0.0
+endpoint / 32,43,1.0,0.0
+endpoint / 32,44,1.0,0.0
+endpoint / 32,45,1.0,0.0
+endpoint / 32,46,1.0,0.0
+endpoint / 32,47,1.0,0.0
+endpoint / 32,48,1.0,0.0
+endpoint / 32,49,1.0,0.0
+endpoint / 32,50,1.0,0.0
+endpoint / 32,51,1.0,0.0
+endpoint / 32,52,1.0,0.0
+endpoint / 32,53,1.0,0.0
+endpoint / 32,54,1.0,0.0
+endpoint / 32,55,1.0,0.0
+endpoint / 32,56,1.0,0.0
+endpoint / 32,57,1.0,0.0
+endpoint / 32,58,1.0,0.0
+endpoint / 32,59,1.0,0.0
+endpoint / 32,60,1.0,0.0
+endpoint / 32,61,1.0,0.0
+endpoint / 32,62,1.0,0.0
+endpoint / 32,63,1.0,0.0
+endpoint / 32,64,1.0,0.0
+endpoint / 32,65,1.0,0.0
+endpoint / 32,66,1.0,0.0
+endpoint / 32,67,1.0,0.0
+endpoint / 32,68,1.0,0.0
+endpoint / 32,69,1.0,0.0
+endpoint / 32,70,1.0,0.0
+endpoint / 32,71,1.0,0.0
+endpoint / 32,72,1.0,0.0
+endpoint / 32,73,1.0,0.0
+endpoint / 32,74,1.0,0.0
+endpoint / 32,75,1.0,0.0
+endpoint / 32,76,1.0,0.0
+endpoint / 32,77,1.0,0.0
+endpoint / 32,78,1.0,0.0
+endpoint / 32,79,1.0,0.0
+near zero / 32,0,1.0,0.0
+near zero / 32,1,1.0,0.0
+near zero / 32,2,1.0,0.0
+near zero / 32,3,1.0,0.0
+near zero / 32,4,1.0,0.0
+near zero / 32,5,1.0,0.0
+near zero / 32,6,1.0,0.0
+near zero / 32,7,1.0,0.0
+near zero / 32,8,1.0,0.0
+near zero / 32,9,1.0,1.0
+near zero / 32,10,1.0,0.0
+near zero / 32,11,1.0,0.0
+near zero / 32,12,1.0,1.0
+near zero / 32,13,1.0,0.0
+near zero / 32,14,1.0,1.0
+near zero / 32,15,1.0,1.0
+near zero / 32,16,1.0,1.0
+near zero / 32,17,1.0,1.0
+near zero / 32,18,1.0,1.0
+near zero / 32,19,1.0,1.0
+near zero / 32,20,1.0,0.0
+near zero / 32,21,1.0,0.0
+near zero / 32,22,1.0,0.0
+near zero / 32,23,1.0,0.0
+near zero / 32,24,1.0,1.0
+near zero / 32,25,1.0,0.0
+near zero / 32,26,1.0,0.0
+near zero / 32,27,1.0,1.0
+near zero / 32,28,1.0,0.0
+near zero / 32,29,1.0,0.0
+near zero / 32,30,1.0,1.0
+near zero / 32,31,1.0,0.0
+near zero / 32,32,1.0,0.0
+near zero / 32,33,1.0,0.0
+near zero / 32,34,1.0,0.0
+near zero / 32,35,1.0,0.0
+near zero / 32,36,1.0,1.0
+near zero / 32,37,1.0,0.0
+near zero / 32,38,1.0,0.0
+near zero / 32,39,1.0,0.0
+near zero / 32,40,1.0,0.0
+near zero / 32,41,1.0,0.0
+near zero / 32,42,1.0,0.0
+near zero / 32,43,1.0,0.0
+near zero / 32,44,1.0,1.0
+near zero / 32,45,1.0,0.0
+near zero / 32,46,1.0,1.0
+near zero / 32,47,1.0,0.0
+near zero / 32,48,1.0,1.0
+near zero / 32,49,1.0,0.0
+near zero / 32,50,1.0,0.0
+near zero / 32,51,1.0,0.0
+near zero / 32,52,1.0,0.0
+near zero / 32,53,1.0,0.0
+near zero / 32,54,1.0,0.0
+near zero / 32,55,1.0,0.0
+near zero / 32,56,1.0,0.0
+near zero / 32,57,1.0,1.0
+near zero / 32,58,1.0,1.0
+near zero / 32,59,1.0,0.0
+near zero / 32,60,1.0,1.0
+near zero / 32,61,1.0,0.0
+near zero / 32,62,1.0,1.0
+near zero / 32,63,1.0,1.0
+near zero / 32,64,1.0,0.0
+near zero / 32,65,1.0,0.0
+near zero / 32,66,1.0,0.0
+near zero / 32,67,1.0,0.0
+near zero / 32,68,1.0,0.0
+near zero / 32,69,1.0,0.0
+near zero / 32,70,1.0,0.0
+near zero / 32,71,1.0,0.0
+near zero / 32,72,1.0,0.0
+near zero / 32,73,1.0,1.0
+near zero / 32,74,1.0,0.0
+near zero / 32,75,1.0,1.0
+near zero / 32,76,1.0,1.0
+near zero / 32,77,1.0,0.0
+near zero / 32,78,1.0,0.0
+near zero / 32,79,1.0,0.0
+interior / 32,0,1.0,1.0
+interior / 32,1,0.0,1.0
+interior / 32,2,0.0,1.0
+interior / 32,3,1.0,1.0
+interior / 32,4,1.0,1.0
+interior / 32,5,0.0,0.0
+interior / 32,6,0.0,0.0
+interior / 32,7,1.0,1.0
+interior / 32,8,1.0,1.0
+interior / 32,9,1.0,1.0
+interior / 32,10,0.0,1.0
+interior / 32,11,0.0,0.0
+interior / 32,12,0.0,0.0
+interior / 32,13,1.0,1.0
+interior / 32,14,1.0,1.0
+interior / 32,15,0.0,1.0
+interior / 32,16,1.0,1.0
+interior / 32,17,1.0,1.0
+interior / 32,18,0.0,1.0
+interior / 32,19,1.0,1.0
+interior / 32,20,0.0,1.0
+interior / 32,21,0.0,1.0
+interior / 32,22,0.0,1.0
+interior / 32,23,0.0,0.0
+interior / 32,24,1.0,1.0
+interior / 32,25,1.0,1.0
+interior / 32,26,1.0,1.0
+interior / 32,27,1.0,1.0
+interior / 32,28,1.0,1.0
+interior / 32,29,1.0,1.0
+interior / 32,30,0.0,1.0
+interior / 32,31,1.0,1.0
+interior / 32,32,0.0,1.0
+interior / 32,33,1.0,1.0
+interior / 32,34,0.0,0.0
+interior / 32,35,1.0,1.0
+interior / 32,36,0.0,0.0
+interior / 32,37,1.0,1.0
+interior / 32,38,0.0,0.0
+interior / 32,39,1.0,1.0
+interior / 32,40,0.0,0.0
+interior / 32,41,0.0,0.0
+interior / 32,42,0.0,0.0
+interior / 32,43,1.0,1.0
+interior / 32,44,0.0,1.0
+interior / 32,45,1.0,1.0
+interior / 32,46,0.0,1.0
+interior / 32,47,1.0,1.0
+interior / 32,48,0.0,0.0
+interior / 32,49,1.0,1.0
+interior / 32,50,0.0,1.0
+interior / 32,51,0.0,0.0
+interior / 32,52,1.0,1.0
+interior / 32,53,1.0,1.0
+interior / 32,54,1.0,1.0
+interior / 32,55,0.0,0.0
+interior / 32,56,0.0,1.0
+interior / 32,57,1.0,1.0
+interior / 32,58,1.0,1.0
+interior / 32,59,1.0,1.0
+interior / 32,60,0.0,1.0
+interior / 32,61,0.0,0.0
+interior / 32,62,0.0,0.0
+interior / 32,63,0.0,1.0
+interior / 32,64,1.0,1.0
+interior / 32,65,0.0,0.0
+interior / 32,66,1.0,1.0
+interior / 32,67,1.0,1.0
+interior / 32,68,1.0,1.0
+interior / 32,69,0.0,1.0
+interior / 32,70,1.0,1.0
+interior / 32,71,1.0,1.0
+interior / 32,72,1.0,1.0
+interior / 32,73,1.0,1.0
+interior / 32,74,0.0,1.0
+interior / 32,75,1.0,1.0
+interior / 32,76,0.0,0.0
+interior / 32,77,1.0,1.0
+interior / 32,78,1.0,1.0
+interior / 32,79,0.0,0.0

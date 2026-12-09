@@ -1,0 +1,10 @@
+*.md text eol=lf
+*.py text eol=lf
+*.toml text eol=lf
+*.yml text eol=lf
+*.lock text eol=lf
+*.cff text eol=lf
+/.python-version text eol=lf
+/LICENSE text eol=lf
+# Study manifests check exact bytes, including recorded CSV line endings.
+studies/** -text whitespace=cr-at-eol

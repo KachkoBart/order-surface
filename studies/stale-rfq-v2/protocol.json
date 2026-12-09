@@ -1,0 +1,89 @@
+{
+  "artifacts": [
+    "execution.json",
+    "sessions.csv",
+    "summary.json",
+    "REPORT.md",
+    "study.png",
+    "study.py",
+    "research.ipynb"
+  ],
+  "baseline": "Same event sequence observed without delay. False negatives are measured against known simulated inventory.",
+  "execution": {
+    "seed": 20261208,
+    "replicates": 80,
+    "factors": [
+      {
+        "label": "lag 0, persistence 0",
+        "lag_events": 0,
+        "persistence": 0
+      },
+      {
+        "label": "lag 0, persistence 0.75",
+        "lag_events": 0,
+        "persistence": 0.75
+      },
+      {
+        "label": "lag 1, persistence 0",
+        "lag_events": 1,
+        "persistence": 0
+      },
+      {
+        "label": "lag 1, persistence 0.75",
+        "lag_events": 1,
+        "persistence": 0.75
+      },
+      {
+        "label": "lag 4, persistence 0",
+        "lag_events": 4,
+        "persistence": 0
+      },
+      {
+        "label": "lag 4, persistence 0.75",
+        "lag_events": 4,
+        "persistence": 0.75
+      },
+      {
+        "label": "lag 12, persistence 0",
+        "lag_events": 12,
+        "persistence": 0
+      },
+      {
+        "label": "lag 12, persistence 0.75",
+        "lag_events": 12,
+        "persistence": 0.75
+      },
+      {
+        "label": "lag 30, persistence 0",
+        "lag_events": 30,
+        "persistence": 0
+      },
+      {
+        "label": "lag 30, persistence 0.75",
+        "lag_events": 30,
+        "persistence": 0.75
+      }
+    ]
+  },
+  "experimental_design": "Paired independent simulated sessions over RFQ event count; use the same random stream across delays, retain clustered and unclustered scenarios. Initial observations based on first available sample are retained.",
+  "hypothesis": "Delayed snapshots miss more threshold breaches as latency increases, with possible non-monotonic changes due to persistence.",
+  "limitations": "Stylized signed arrivals and inventory innovations. A diagnostic of observations, without interventions, quote responses, prices, or trading outcomes.",
+  "metrics": [
+    "Fraction of snapshots with |inventory| ≥ 6 and stale |inventory| < 6"
+  ],
+  "reproducibility_manifest": {
+    "method": "fixed NumPy generator, paired by unique replicate id",
+    "seed": 20261208
+  },
+  "research_id": "stale-rfq",
+  "research_question": "How much does a stale inventory snapshot obscure a contemporaneous breach in a clustered RFQ stream?",
+  "schema": 1,
+  "sources": [
+    "https://arxiv.org/abs/2612.10372"
+  ],
+  "statistical_tests": "Prespecified paired difference by simulation replicate. Report pointwise seeded paired-bootstrap 95% intervals; exploratory sweep, without simultaneous coverage or claims of real-world causation.",
+  "dataset": {
+    "origin": "synthetic",
+    "external_files": []
+  }
+}

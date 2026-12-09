@@ -1,0 +1,56 @@
+{
+  "seed": 20261208,
+  "replicates": 80,
+  "factors": [
+    {
+      "label": "lag 0, persistence 0",
+      "lag_events": 0,
+      "persistence": 0
+    },
+    {
+      "label": "lag 0, persistence 0.75",
+      "lag_events": 0,
+      "persistence": 0.75
+    },
+    {
+      "label": "lag 1, persistence 0",
+      "lag_events": 1,
+      "persistence": 0
+    },
+    {
+      "label": "lag 1, persistence 0.75",
+      "lag_events": 1,
+      "persistence": 0.75
+    },
+    {
+      "label": "lag 4, persistence 0",
+      "lag_events": 4,
+      "persistence": 0
+    },
+    {
+      "label": "lag 4, persistence 0.75",
+      "lag_events": 4,
+      "persistence": 0.75
+    },
+    {
+      "label": "lag 12, persistence 0",
+      "lag_events": 12,
+      "persistence": 0
+    },
+    {
+      "label": "lag 12, persistence 0.75",
+      "lag_events": 12,
+      "persistence": 0.75
+    },
+    {
+      "label": "lag 30, persistence 0",
+      "lag_events": 30,
+      "persistence": 0
+    },
+    {
+      "label": "lag 30, persistence 0.75",
+      "lag_events": 30,
+      "persistence": 0.75
+    }
+  ]
+}

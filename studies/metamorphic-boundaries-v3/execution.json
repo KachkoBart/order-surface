@@ -1,0 +1,51 @@
+{
+  "seed": 20261208,
+  "replicates": 80,
+  "factors": [
+    {
+      "label": "endpoint / 4",
+      "boundary_draws": 4,
+      "mutation_family": 0
+    },
+    {
+      "label": "near zero / 4",
+      "boundary_draws": 4,
+      "mutation_family": 1
+    },
+    {
+      "label": "interior / 4",
+      "boundary_draws": 4,
+      "mutation_family": 2
+    },
+    {
+      "label": "endpoint / 16",
+      "boundary_draws": 16,
+      "mutation_family": 0
+    },
+    {
+      "label": "near zero / 16",
+      "boundary_draws": 16,
+      "mutation_family": 1
+    },
+    {
+      "label": "interior / 16",
+      "boundary_draws": 16,
+      "mutation_family": 2
+    },
+    {
+      "label": "endpoint / 32",
+      "boundary_draws": 32,
+      "mutation_family": 0
+    },
+    {
+      "label": "near zero / 32",
+      "boundary_draws": 32,
+      "mutation_family": 1
+    },
+    {
+      "label": "interior / 32",
+      "boundary_draws": 32,
+      "mutation_family": 2
+    }
+  ]
+}

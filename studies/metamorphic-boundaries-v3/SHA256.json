@@ -1,0 +1,12 @@
+{
+  "cover.png": "d2cebcf9f74117b186cccfd0d6c4d361f0334491e0c2c05b74fb041579ca3295",
+  "execution.json": "b5d447b02c9ec6c3b550a50669ce60a710ecee7da5398cb880a2ac27b01caf99",
+  "protocol.json": "fbd8fb1ced82dd289895b69e9dbde734d87cdc4ce847bb1cf0da68368b592b75",
+  "README.md": "ac3a1411d51e633a6cef5fb47fea480d816106d33a8a0c828bd246d1b5102ede",
+  "REPORT.md": "213cac9bad1697a1c0f762adb34cb7aef67dd1ab3c0cc385d07f85cc94d9b80f",
+  "research.ipynb": "8ddd2b0bc9858f849b667f6117105155d308b8e68391e0ddf2310be9e11488a6",
+  "sessions.csv": "5d1eef493470fa14409a57b67a0fd4c5dcf15c7df31799ab9a366d4396a5ccff",
+  "study.png": "b2dc50e61e3d46f5e23e30ec10d2ad39f7bff4b10334b6bbdcbae6de662ab0a2",
+  "study.py": "309495ccd100e5fe220de89fb4a793accc1fe1174b70ef99765954f81b6145e4",
+  "summary.json": "17a62fdbe5bd96878eae865b065cb84a8c02c3fc6fb7fe13a7eef1640e972d17"
+}

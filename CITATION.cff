@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use Order Surface, cite the repository and include the study ID and commit you used."
+title: "Order Surface"
+type: software
+version: 0.1.0
+authors:
+  - name: "Order Surface"
+abstract: "Independent synthetic experiments on market microstructure, quantitative methods, and trading systems engineering."
+keywords:
+  - market microstructure
+  - quantitative research
+  - financial machine learning
+  - trading systems
+  - simulation

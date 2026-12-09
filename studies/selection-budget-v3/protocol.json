@@ -1,0 +1,99 @@
+{
+  "artifacts": [
+    "execution.json",
+    "sessions.csv",
+    "summary.json",
+    "REPORT.md",
+    "study.png",
+    "study.py",
+    "research.ipynb"
+  ],
+  "baseline": "Absolute training IC minus absolute holdout IC for the first, prespecified noise feature",
+  "execution": {
+    "seed": 20261208,
+    "replicates": 80,
+    "factors": [
+      {
+        "label": "1 trials / correlation 0",
+        "candidate_count": 1,
+        "feature_correlation": 0
+      },
+      {
+        "label": "1 trials / correlation 0.65",
+        "candidate_count": 1,
+        "feature_correlation": 0.65
+      },
+      {
+        "label": "1 trials / correlation 0.95",
+        "candidate_count": 1,
+        "feature_correlation": 0.95
+      },
+      {
+        "label": "8 trials / correlation 0",
+        "candidate_count": 8,
+        "feature_correlation": 0
+      },
+      {
+        "label": "8 trials / correlation 0.65",
+        "candidate_count": 8,
+        "feature_correlation": 0.65
+      },
+      {
+        "label": "8 trials / correlation 0.95",
+        "candidate_count": 8,
+        "feature_correlation": 0.95
+      },
+      {
+        "label": "32 trials / correlation 0",
+        "candidate_count": 32,
+        "feature_correlation": 0
+      },
+      {
+        "label": "32 trials / correlation 0.65",
+        "candidate_count": 32,
+        "feature_correlation": 0.65
+      },
+      {
+        "label": "32 trials / correlation 0.95",
+        "candidate_count": 32,
+        "feature_correlation": 0.95
+      },
+      {
+        "label": "128 trials / correlation 0",
+        "candidate_count": 128,
+        "feature_correlation": 0
+      },
+      {
+        "label": "128 trials / correlation 0.65",
+        "candidate_count": 128,
+        "feature_correlation": 0.65
+      },
+      {
+        "label": "128 trials / correlation 0.95",
+        "candidate_count": 128,
+        "feature_correlation": 0.95
+      }
+    ]
+  },
+  "experimental_design": "Search first 256 observations and evaluate on untouched final 256. Features are Gaussian with a shared factor, paired search-budget subsets and a stable fixed non-selected comparator.",
+  "hypothesis": "Increasing the search budget enlarges the in-sample versus holdout gap, with a smaller gain among highly correlated candidate features.",
+  "limitations": "Independent observations in the holdout and no true signal. This illustrates multiple trials and correlated features, not real alpha, backtest returns, or LLM evaluation.",
+  "metrics": [
+    "Absolute training IC minus absolute holdout IC for the selected noise feature (Pearson r)"
+  ],
+  "reproducibility_manifest": {
+    "method": "fixed NumPy generator, paired by unique replicate id",
+    "seed": 20261208
+  },
+  "research_id": "selection-budget",
+  "research_question": "How do search budget and feature dependence affect the selected train-to-holdout IC gap under a known null?",
+  "schema": 1,
+  "sources": [
+    "https://arxiv.org/abs/2612.10760"
+  ],
+  "statistical_tests": "Descriptive observed paired means, no interval or hypothesis tests. The synthetic candidate search measures selection inflation; no comparison of ledger completeness or real strategies is performed.",
+  "dataset": {
+    "origin": "synthetic",
+    "external_files": []
+  }
+}

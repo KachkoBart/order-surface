@@ -1,0 +1,46 @@
+{
+  "seed": 20261208,
+  "replicates": 80,
+  "factors": [
+    {
+      "label": "dispersion 0, coupling 0",
+      "size_dispersion": 0,
+      "cost_coupling": 0
+    },
+    {
+      "label": "dispersion 0, coupling 0.25",
+      "size_dispersion": 0,
+      "cost_coupling": 0.25
+    },
+    {
+      "label": "dispersion 0.4, coupling 0",
+      "size_dispersion": 0.4,
+      "cost_coupling": 0
+    },
+    {
+      "label": "dispersion 0.4, coupling 0.25",
+      "size_dispersion": 0.4,
+      "cost_coupling": 0.25
+    },
+    {
+      "label": "dispersion 0.9, coupling 0",
+      "size_dispersion": 0.9,
+      "cost_coupling": 0
+    },
+    {
+      "label": "dispersion 0.9, coupling 0.25",
+      "size_dispersion": 0.9,
+      "cost_coupling": 0.25
+    },
+    {
+      "label": "dispersion 1.4, coupling 0",
+      "size_dispersion": 1.4,
+      "cost_coupling": 0
+    },
+    {
+      "label": "dispersion 1.4, coupling 0.25",
+      "size_dispersion": 1.4,
+      "cost_coupling": 0.25
+    }
+  ]
+}
