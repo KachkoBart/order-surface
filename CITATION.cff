@@ -3,8 +3,10 @@ message: "If you use Order Surface, cite the repository and include the study ID
 title: "Order Surface"
 type: software
 version: 0.1.0
+repository-code: "https://github.com/KachkoBart/order-surface"
 authors:
-  - name: "Order Surface"
+  - family-names: "Shvets"
+    given-names: "Viktor"
 abstract: "Independent synthetic experiments on market microstructure, quantitative methods, and trading systems engineering."
 keywords:
   - market microstructure

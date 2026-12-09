@@ -35,4 +35,4 @@ The tests regenerate all five studies from their recorded seeds, compare numeric
 
 Each study cites its motivating literature and defines the statistic, sample, and limits. The packages include the generators and resulting session data. See the [research index](docs/research-index.md) for scientific references and published articles. Rates and effects characterize these synthetic generators and parameter grids. Exchange feeds, order execution, and trading returns were outside the experiments.
 
-[Substack](https://viktor429457.substack.com/) · [X](https://x.com/ViktorShvetsHFT) · [Citation](CITATION.cff) · [Contributing](CONTRIBUTING.md) · [Licensing](LICENSE)
+[Substack](https://viktor429457.substack.com/) · [X](https://x.com/ViktorShvetsHFT) · [Citation](CITATION.cff) · [Contributing](CONTRIBUTING.md) · [Licensing](LICENSES.md)
