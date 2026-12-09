@@ -8,3 +8,6 @@
 /LICENSE text eol=lf
 # Study manifests check exact bytes, including recorded CSV line endings.
 studies/** -text whitespace=cr-at-eol
+
+# Matplotlib writes spaces inside multiline SVG path attributes.
+studies/spread-vs-visible-depth-v1/figures/*.svg whitespace=-blank-at-eol,cr-at-eol

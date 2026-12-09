@@ -1,0 +1,47 @@
+{
+  "study": "spread-vs-visible-depth-v1",
+  "status": "frozen before economic outcomes",
+  "archive": {
+    "doi": "10.5281/zenodo.10600374",
+    "sha256": "9607f27bc61ac7912cf29ff244f088b3507c3b2238a9cb8204ad24f158b7bbac",
+    "start_hour_label": "2022-01-01 00:00:00",
+    "hours": 8760,
+    "assets": ["BTC", "ETH", "XRP"],
+    "venues": ["Bequant", "Binance", "Bitstamp", "CEXIO", "Huobi", "Kraken"],
+    "quote": "USDT as labelled in the archive (paper calls it USD)"
+  },
+  "sampling": "Match exact naive archive hour labels by asset without forward-filling or assuming UTC. Snapshot, not events. Bootstrap units keep all venues, assets and sides together by day.",
+  "book": {
+    "usable": "Both sides have a positive finite price and volume, with best positive bid strictly below best positive ask. Sort, discard zeros, sum equal-price entries and count distinct prices. Default treats volume as base units, supported by the paper's price times volume formula.",
+    "reference": "Median of usable venue mid-prices for each asset and hour label, fixed across all policy, size and sensitivity comparisons.",
+    "relative_spread_bps": "10000 times best ask minus best bid divided by that venue's own mid.",
+    "depth_bands_bps": [5, 10, 25, 50],
+    "band_metric": "Sum price times positive base quantity on each side within a symmetric band around venue mid, including the boundary. Report quote-notional and multiples of the primary size. Observed depth is a lower bound if the visible book ends before the band's outer edge. Report this endpoint test separately.",
+    "precision": "Use archived prices decoded to binary64, with no tick-grid inference or reconstruction. Exact, 0.01 (primary), 0.1 and 0.25 bps tie tolerance, each applied to spread and sweep scores."
+  },
+  "comparison": {
+    "primary_quote_notional": 10000,
+    "quote_notionals": [1000, 10000, 25000, 50000, 100000],
+    "quantity": "Common quote notional divided by reference mid gives the same base quantity for every candidate venue for the asset, label and side.",
+    "primary_side": "Report buy and sell and each asset, with a pooled headline equally weighting eligible asset-hour-sides.",
+    "sweeps": "Take all or part of aggregated positive displayed amounts in price priority. Full coverage requires enough visible base quantity; tolerate only 1e-12 relative floating-point error at the quantity boundary. Direction-adjusted sweep VWAP relative to reference mid in bps (smaller is better, may be negative). Store no hourly outcomes in the deliverable.",
+    "primary_policy": "lenient: every hour label; candidate venues with a usable book and full displayed coverage at the evaluated size, side and depth cap. The matched comparison requires at least two eligible venues. Compute both rankings using exactly the same candidates.",
+    "strict_policy": "strict_all18: same candidates and comparison within hours where all 18 asset-venue books have exactly 20 distinct positive price levels per side.",
+    "other_policies": ["strict_pair6 (all six venues at full positive depth for that asset)", "all_six_cover (all six usable and fully covering for that asset, side and size)"],
+    "denominators": "Report all potential asset-hour-sides, retained policy cells, cells with at least two usable venues, at least two fully covering venues and all six fully covering, excluded or censored venue-sides, candidate-count histogram and n evaluated. Report among policy cells with at least two usable venues when every narrowest-spread venue is too shallow, considering all usable venues before the full-coverage screen.",
+    "winner_sets": "Each candidate whose score is within absolute tolerance of the minimum is a winner. Primary outcome is disjoint spread and sweep winner sets among cells with at least two eligible venues. Also report ambiguous agreement (some, but not all, spread winners in the sweep set) and equal exact-minimum scores through the no-tolerance run.",
+    "regret": "For the best and worst sweep score within the spread winner set, subtract the exact minimum sweep score. Report conditional mean, median and 95th percentile for best regret, and mean for worst regret.",
+    "depth_cap_check": "Compare top 1 and top 5 rankings to top 20 on each cap's identical covering-venue set. Compute both capped and top-20 scores on that set. Also report all available size curves under top 20. Depth profiles use 20 visible levels."
+  },
+  "uncertainty": {
+    "method": "Pointwise percentile intervals from circular moving blocks of consecutive label-days. Paired differences strict_all18 minus lenient use the same wraps and starts, retaining the observed eligibility rules.",
+    "primary_block_days": 7,
+    "block_days": [1, 7, 14],
+    "replicates": 2000,
+    "seed": 20261209,
+    "interval": [0.025, 0.975],
+    "scope": "Interval for guaranteed disagreement rate and mean best-tie regret on each main slice, with paired rate difference for the primary size. Show split-year summaries, daily disagreement lag correlations, and conditional counts. These are descriptive sensitivity intervals, with no p-values or causal/time-generalization claims."
+  },
+  "sensitivity": ["leave one venue out using unchanged quantity reference", "exclude equal-price duplicates rather than summing", "assume field holds quote notional and divide by price (stress only, not evidence of this unit)", "vary winner tie tolerance", "vary depth cap on shared candidates", "Jan-Jun vs Jul-Dec and segmented results by venue, pair and side", "compare policy coverage per pair per side and exact all 18"],
+  "publication": "CC BY 4.0 source attribution and modifications, original code and aggregate results only. No raw or hour-level records. The archive omits full depth, the event clock, fees, fills, queue and intrahour updates. Outputs represent price calculations over visible snapshots, not predictions of executed trades."
+}

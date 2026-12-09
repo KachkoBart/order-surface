@@ -4,12 +4,13 @@
 
 *Exploring the mechanics of financial markets.*
 
-Order Surface is an independent research project on market microstructure, quantitative methods, and trading systems engineering. The experiments start with a known synthetic outcome and change one part of the measurement or evaluation. The five studies below cover event clocks, RFQ inventory, pricing-library tests, feature selection, and execution-cost aggregation.
+Order Surface is an independent research project on market microstructure, quantitative methods, and trading systems engineering. Five synthetic studies isolate event clocks, RFQ inventory, pricing-library tests, feature selection, and execution-cost aggregation. The empirical study applies a fixed spread-and-depth protocol to openly deposited hourly books.
 
 ## Studies
 
-| Study | What the simulation found | Reproduce |
+| Study | What the study found | Reproduce |
 | --- | --- | --- |
+| [Spread versus visible depth](studies/spread-vs-visible-depth-v1/README.md) | In 24,872 of 52,554 eligible comparisons at 10,000 USDT-equivalent, the narrowest spread and cheapest visible sweep had disjoint winner sets. | [Notebook](studies/spread-vs-visible-depth-v1/study.ipynb) · [Results](studies/spread-vs-visible-depth-v1/REPORT.md) |
 | [A common burst can look like a common shock](studies/clock-aggregation-v1/README.md) | With independent streams sharing a fixed activity burst, circular shifts rejected in 79/80 sessions. Resampling within 250 ms windows rejected in 4/80. | [Notebook](studies/clock-aggregation-v1/clock-research.ipynb) · [Substack](https://viktor429457.substack.com/p/a-common-burst-can-look-like-a-common) |
 | [Stale RFQ inventory snapshots](studies/stale-rfq-v2/README.md) | With a 30-event lag and zero persistence, 10.3% of all snapshots missed a contemporaneous inventory breach on average. | [Notebook](studies/stale-rfq-v2/research.ipynb) · [Results](studies/stale-rfq-v2/REPORT.md) |
 | [Boundary testing at a fixed query budget](studies/metamorphic-boundaries-v3/README.md) | Replacing 16 of 64 uniform draws with boundary draws raised detection of the exact-zero defect from 0/80 to 80/80 and lowered detection of an interior defect from 61/80 to 52/80. | [Notebook](studies/metamorphic-boundaries-v3/research.ipynb) · [Results](studies/metamorphic-boundaries-v3/REPORT.md) |
@@ -29,11 +30,11 @@ uv sync --locked --group notebooks
 uv run --locked --no-sync python -m unittest discover -s tests -v
 ```
 
-The tests regenerate all five studies from their recorded seeds, compare numeric results with the checked-in files, execute the five notebooks, and verify file checksums and local documentation links. See [reproduction and data provenance](docs/reproduction.md) for individual runs, numeric tolerances, and the figure inputs.
+The tests regenerate all five synthetic studies from their recorded seeds, compare numeric results with the checked-in files, execute the five notebooks, and verify file checksums and local documentation links. A separate step runs the empirical study’s regression checks without the upstream archive. Set ATHENA_BOOK_ZIP to the original ZIP to execute the empirical notebook in the packaging tests. See [reproduction and data provenance](docs/reproduction.md) for individual runs, numeric tolerances, and the figure inputs.
 
 ## Sources and limitations
 
-Each study cites its motivating literature and defines the statistic, sample, and limits. The packages include the generators and resulting session data. See the [research index](docs/research-index.md) for scientific references and published articles. Rates and effects characterize these synthetic generators and parameter grids. Exchange feeds, order execution, and trading returns were outside the experiments.
+Each study cites its motivating literature and defines the statistic, sample, and limits. Synthetic packages include their generators and session data. The empirical package includes aggregate results and a checksum-verified recipe for the source archive. See the [research index](docs/research-index.md) for scientific references and published articles. Synthetic effects describe the respective generators. The empirical rates describe visible book snapshots from 2022 and the stated venue and size filters.
 
 [Substack](https://viktor429457.substack.com/) · [X](https://x.com/ViktorShvetsHFT) · [Citation](CITATION.cff) · [Contributing](CONTRIBUTING.md) · [Licensing](LICENSES.md)
 

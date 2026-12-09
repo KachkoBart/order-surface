@@ -5,12 +5,15 @@ Use these versioned study IDs in citations, issues, and links. A change to an ex
 | Study ID | Package | Related publication |
 | --- | --- | --- |
 | `clock-aggregation-v1` | [Clock aggregation and conditional jitter](../studies/clock-aggregation-v1/README.md) | [A common burst can look like a common shock](https://viktor429457.substack.com/p/a-common-burst-can-look-like-a-common) |
+| `spread-vs-visible-depth-v1` | [Spread versus visible depth](../studies/spread-vs-visible-depth-v1/README.md) | |
 | `stale-rfq-v2` | [Stale RFQ inventory snapshots](../studies/stale-rfq-v2/README.md) | |
 | `metamorphic-boundaries-v3` | [Boundary testing at a fixed query budget](../studies/metamorphic-boundaries-v3/README.md) | |
 | `selection-budget-v3` | [Search budget and in-sample correlation](../studies/selection-budget-v3/README.md) | |
 | `normalization-sensitivity-v3` | [Order-size weighting](../studies/normalization-sensitivity-v3/README.md) | |
 
 ## Scientific references
+
+- Henker, R., Atzberger, D., Vollmer, J. O., Scheibel, W., Döllner, J., and Bick, M. (2024). [Order Book Data from Six Crypto-Exchanges](https://doi.org/10.5281/zenodo.10600374), version 1. Zenodo. CC BY 4.0.
 
 - Deschatre, T., Gruet, P., and Hoffmann, M. (2026). [Common shock multivariate Hawkes processes and multiscale statistical calibration](https://arxiv.org/abs/2612.11615v1).
 - Amarasingham, A., Harrison, M. T., Hatsopoulos, N. G., and Geman, S. (2012). [Conditional modeling and the jitter method of spike resampling](https://pubmed.ncbi.nlm.nih.gov/22031767/). *Journal of Neurophysiology*, 107(2), 517–531.
